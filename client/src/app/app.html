@@ -1,8 +1,8 @@
 <h1>{{title}}</h1>
 
-<ul class="list-group">
-    @for (user of users; track user.id) {
-        <li class="list-group-item">
+<ul>
+    @for(user of users; track user.id){
+        <li>
             {{ user.id }} - {{ user.userName }}
         </li>
     }
